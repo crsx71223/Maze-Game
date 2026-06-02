@@ -1,4 +1,4 @@
-package com.example.mazegame;
+package com.onurkeskin.mazegame;
 
 public class MazeManager {
     private static MazeManager instance;
@@ -27,9 +27,14 @@ public class MazeManager {
                 { 6,  5,  6,  5}
         };
 
-        // Start room detection placeholder
-        startRow = 0;
-        startCol = 0;
+        for (int r = 0; r < maze.length; r++) {
+            for (int c = 0; c < maze[r].length; c++) {
+                if ((maze[r][c] & 16) != 0) {
+                    startRow = r;
+                    startCol = c;
+                }
+            }
+        }
         currentRow = startRow;
         currentCol = startCol;
     }
