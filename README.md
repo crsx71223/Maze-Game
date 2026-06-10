@@ -1,7 +1,7 @@
 # Maze Game
 
 **Course:** Introduction to Mobile Systems  
-**Lab Number:** 5  
+**Set Number:** 5  
 **Student Name:** Onur Keskin  
 **Student ID:** 54825  
 
